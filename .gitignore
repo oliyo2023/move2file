@@ -1,0 +1,27 @@
+# 构建产物 / binaries
+*.exe
+*.exe~
+move2file
+
+# Go 测试 / 覆盖率
+*.test
+*.out
+coverage.txt
+
+# 运行时生成的文件（出现在仓库根目录或 -out 指定目录；勿提交个人数据）
+/LinkRecords.txt
+/Restore-Links.ps1
+*_backup_*/
+*.move2file.tmp
+
+# 编辑器 / 操作系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地环境
+.env
+.env.local
